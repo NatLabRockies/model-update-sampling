@@ -1,0 +1,10 @@
+{
+  "source_sha256": {
+    "data/fpeam_inputs/production_2017_bc1060.csv": "a98e1752127420490e9fead9758acdbaa0fbb50564fa8adadc8eb33ede64abcf",
+    "data/fpeam_inputs/truck_capacity.csv": "37041ccf5494aa49d5032266f4a2678a59983935742d41703966aa2a58d4e96c",
+    "data/sampling/downstream_log_ratio.parquet": "d9a98e9da55c18fd63fc29a652b264bd5a187674e2f5a831ca5d5d64ce5dd66d",
+    "outputs/paper_stratified_validation_2026-12-01-pilot/tables/table_pilot_counties.csv": "7a4581d25b82e2dc0d44b851d8e210c480dc7c6f20de26535f317cb83b2695e9",
+    "outputs/paper_stratified_validation_2026-12-01-pilot/tables/table_demonstration_counties.csv": "ad963de22c8fc6bb11e7322793428b1f0286a4a78711c87008ea11388d20dad1",
+    "outputs/paper_stratified_validation_2026-12-01-pilot/tables/table_demonstration_sample.csv": "26d88e2d834182608973648b041e39b28a6de8b503c4f0555ec7f3d891c78223"
+  }
+}
